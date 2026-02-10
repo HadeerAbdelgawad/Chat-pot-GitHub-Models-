@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* small helpers */
+.dot { display:inline-block }
+.delay-75 { animation-delay: 75ms }
+.delay-150 { animation-delay: 150ms }
+
+/* make body full height background consistent */
+html, body, #root { height: 100% }
