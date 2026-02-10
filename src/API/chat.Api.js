@@ -11,7 +11,7 @@ export const chatApi = async (messages) => {
             model: 'openai/gpt-4o-mini',
             messages,
             temperature: 0.8,
-            max_tokens: 100,
+            max_tokens: 500,
             top_p: 1,
         }
 
